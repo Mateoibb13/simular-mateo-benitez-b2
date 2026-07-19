@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Renderizado HTML5 - Funcionamiento de la Web</title>
+
+    <!-- Framework Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Iconos de Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <a
+        class="visually-hidden-focusable"
+        href="#contenido-principal">
+
+        Saltar al contenido principal
+    </a>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-xl navbar-dark bg-dark sticky-top barra-navegacion">
+        <div class="container">
+
+            <a
+                class="navbar-brand d-flex align-items-center gap-2"
+                href="index.html">
+
+                <i class="bi bi-globe2" aria-hidden="true"></i>
+                <span>Cómo funciona la Web</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div
+                class="collapse navbar-collapse"
+                id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="solicitud.html">
+                            Solicitud HTTP
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="servidor.html">
+                            Servidor Web
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            class="nav-link active"
+                            aria-current="page"
+                            href="renderizado.html">
+
+                            Renderizado HTML5
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ejemplo.html">
+                            Ejemplo práctico
+                        </a>
+                    </li>
+
+                </ul>
+
+                <form
+                    class="d-flex ms-xl-3 mt-3 mt-xl-0 barra-busqueda"
+                    id="formularioBusqueda"
+                    role="search">
+
+                    <input
+                        class="form-control"
+                        id="campoBusqueda"
+                        type="search"
+                        placeholder="Buscar tema..."
+                        aria-label="Buscar un tema del sitio"
+                        autocomplete="off"
+                        list="sugerenciasBusqueda"
+                        required>
+
+                    <datalist id="sugerenciasBusqueda">
+                        <option value="URL">
+                        <option value="Protocolo">
+                        <option value="Dominio">
+                        <option value="Ruta">
+                        <option value="Solicitud HTTP">
+                        <option value="GET">
+                        <option value="POST">
+                        <option value="Servidor">
+                        <option value="Respuesta HTTP">
+                        <option value="Código de estado">
+                        <option value="Renderizado HTML5">
+                        <option value="Etiquetas HTML">
+                        <option value="Ejemplo práctico">
+                        <option value="Formulario">
+                    </datalist>
+
+                    <button
+                        class="btn boton-buscar ms-2"
+                        type="submit"
+                        aria-label="Realizar búsqueda">
+
+                        <i class="bi bi-search" aria-hidden="true"></i>
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portada de la etapa -->
+    <header class="hero-inicio">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6 text-lg-start">
+
+                    <span class="badge rounded-pill etiqueta-inicio mb-3">
+                        <i
+                            class="bi bi-code-slash me-1"
+                            aria-hidden="true">
+                        </i>
+
+                        Paso 04 · Renderizado
+                    </span>
+
+                    <h1>
+                        El navegador interpreta
+                        <span class="texto-celeste">HTML5</span>
+                    </h1>
+
+                    <p>
+                        El navegador lee la respuesta, organiza la estructura
+                        HTML y la convierte en una página visible.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mt-4">
+
+                        <a
+                            class="btn btn-lg boton-principal"
+                            href="#etiquetas">
+
+                            Ver etiquetas HTML5
+                        </a>
+
+                        <a
+                            class="btn btn-lg btn-outline-light"
+                            href="ejemplo.html">
+
+                            Ver resultado final
+
+                            <i
+                                class="bi bi-arrow-right ms-2"
+                                aria-hidden="true">
+                            </i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+
+                    <figure class="m-0">
+                        <img
+                            src="img/html5.png"
+                            alt="Código HTML interpretado por el navegador"
+                            class="imagen-principal imagen-hero">
+
+                        <figcaption class="visually-hidden">
+                            El navegador convierte HTML en una página visible.
+                        </figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido-principal">
+
+        <section>
+            <span class="badge paso-actual mb-3">
+                Paso 04
+            </span>
+
+            <h2>El navegador interpreta HTML5</h2>
+
+            <p>
+                Después de recibir la respuesta del servidor, el navegador
+                lee el código HTML, organiza su estructura y muestra el
+                contenido de forma visual para el usuario.
+            </p>
+
+            <div
+                class="alert alerta-tecnologica mt-4 mb-0"
+                role="note">
+
+                <i
+                    class="bi bi-eye-fill me-2"
+                    aria-hidden="true">
+                </i>
+
+                <strong>Renderizar</strong> significa transformar el código
+                recibido en elementos visibles dentro de la pantalla.
+            </div>
+        </section>
+
+        <section id="etiquetas" class="seccion-ancha">
+            <h2>Etiquetas semánticas de HTML5</h2>
+
+            <p>
+                Estas etiquetas indican la función que cumple cada parte
+                del contenido.
+            </p>
+
+            <div class="row g-4 mt-2">
+
+                <article class="col-md-6 col-lg-4">
+                    <div class="card tarjeta-concepto borde-morado h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-card-heading icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                <code class="etiqueta-html">
+                                    &lt;header&gt;
+                                </code>
+                            </h3>
+
+                            <p class="card-text">
+                                Representa el encabezado de una página
+                                o sección.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-4">
+                    <div class="card tarjeta-concepto borde-celeste h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-compass icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                <code class="etiqueta-html">
+                                    &lt;nav&gt;
+                                </code>
+                            </h3>
+
+                            <p class="card-text">
+                                Contiene los enlaces principales
+                                de navegación.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-4">
+                    <div class="card tarjeta-concepto borde-rosa h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-window icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                <code class="etiqueta-html">
+                                    &lt;main&gt;
+                                </code>
+                            </h3>
+
+                            <p class="card-text">
+                                Contiene la información principal
+                                de la página.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-4">
+                    <div class="card tarjeta-concepto borde-amarillo h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-collection icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                <code class="etiqueta-html">
+                                    &lt;section&gt;
+                                </code>
+                            </h3>
+
+                            <p class="card-text">
+                                Agrupa información relacionada
+                                dentro de un mismo tema.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-4">
+                    <div class="card tarjeta-concepto borde-morado h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-file-earmark-text icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                <code class="etiqueta-html">
+                                    &lt;article&gt;
+                                </code>
+                            </h3>
+
+                            <p class="card-text">
+                                Representa contenido independiente
+                                y reutilizable.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-4">
+                    <div class="card tarjeta-concepto borde-celeste h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-layout-text-sidebar-reverse icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                <code class="etiqueta-html">
+                                    &lt;footer&gt;
+                                </code>
+                            </h3>
+
+                            <p class="card-text">
+                                Representa el pie de una página
+                                o sección.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="seccion-ancha">
+            <h2>Ejemplo de código HTML5</h2>
+
+            <p>
+                La estructura semántica permite organizar claramente
+                el contenido.
+            </p>
+
+            <pre
+                class="bloque-codigo mt-4"
+                tabindex="0"><code>&lt;header&gt;
+    &lt;h1&gt;Título de la página&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;section&gt;
+        &lt;h2&gt;Título de la sección&lt;/h2&gt;
+        &lt;p&gt;Contenido de la página web.&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Pie de página&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+        </section>
+
+        <section class="seccion-ancha">
+            <h2>Semántica y accesibilidad</h2>
+
+            <div
+                class="alert alerta-tecnologica mb-0"
+                role="note">
+
+                <i
+                    class="bi bi-universal-access-circle me-2"
+                    aria-hidden="true">
+                </i>
+
+                Las etiquetas semánticas permiten que los navegadores,
+                buscadores y lectores de pantalla comprendan mejor
+                la organización de la página.
+            </div>
+        </section>
+
+        <section class="seccion-ancha">
+            <h2 class="visually-hidden">
+                Navegación entre etapas
+            </h2>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between gap-3">
+
+                <a
+                    class="btn btn-outline-info btn-lg"
+                    href="servidor.html">
+
+                    <i
+                        class="bi bi-arrow-left me-2"
+                        aria-hidden="true">
+                    </i>
+
+                    Volver al Servidor
+                </a>
+
+                <a
+                    class="btn btn-lg boton-principal"
+                    href="ejemplo.html">
+
+                    Continuar al Ejemplo
+
+                    <i
+                        class="bi bi-arrow-right ms-2"
+                        aria-hidden="true">
+                    </i>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>
+            Actividad B2 - Renderizado HTML5
+        </p>
+    </footer>
+
+    <!-- JavaScript propio -->
+    <script src="js/script.js"></script>
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

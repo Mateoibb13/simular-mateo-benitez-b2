@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Solicitud HTTP - Funcionamiento de la Web</title>
+
+    <!-- Framework Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Iconos de Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <a
+        class="visually-hidden-focusable"
+        href="#contenido-principal">
+
+        Saltar al contenido principal
+    </a>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-xl navbar-dark bg-dark sticky-top barra-navegacion">
+        <div class="container">
+
+            <a
+                class="navbar-brand d-flex align-items-center gap-2"
+                href="index.html">
+
+                <i class="bi bi-globe2" aria-hidden="true"></i>
+                <span>Cómo funciona la Web</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div
+                class="collapse navbar-collapse"
+                id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            class="nav-link active"
+                            aria-current="page"
+                            href="solicitud.html">
+
+                            Solicitud HTTP
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="servidor.html">
+                            Servidor Web
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="renderizado.html">
+                            Renderizado HTML5
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ejemplo.html">
+                            Ejemplo práctico
+                        </a>
+                    </li>
+
+                </ul>
+
+                <form
+                    class="d-flex ms-xl-3 mt-3 mt-xl-0 barra-busqueda"
+                    id="formularioBusqueda"
+                    role="search">
+
+                    <input
+                        class="form-control"
+                        id="campoBusqueda"
+                        type="search"
+                        placeholder="Buscar tema..."
+                        aria-label="Buscar un tema del sitio"
+                        autocomplete="off"
+                        list="sugerenciasBusqueda"
+                        required>
+
+                    <datalist id="sugerenciasBusqueda">
+                        <option value="URL">
+                        <option value="Protocolo">
+                        <option value="Dominio">
+                        <option value="Ruta">
+                        <option value="Solicitud HTTP">
+                        <option value="GET">
+                        <option value="POST">
+                        <option value="Servidor">
+                        <option value="Respuesta HTTP">
+                        <option value="Código de estado">
+                        <option value="Renderizado HTML5">
+                        <option value="Etiquetas HTML">
+                        <option value="Ejemplo práctico">
+                        <option value="Formulario">
+                    </datalist>
+
+                    <button
+                        class="btn boton-buscar ms-2"
+                        type="submit"
+                        aria-label="Realizar búsqueda">
+
+                        <i class="bi bi-search" aria-hidden="true"></i>
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portada de la etapa -->
+    <header class="hero-inicio">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6 text-lg-start">
+
+                    <span class="badge rounded-pill etiqueta-inicio mb-3">
+                        <i
+                            class="bi bi-send me-1"
+                            aria-hidden="true">
+                        </i>
+
+                        Paso 02 · Solicitud HTTP
+                    </span>
+
+                    <h1>
+                        El navegador envía una
+                        <span class="texto-celeste">solicitud</span>
+                    </h1>
+
+                    <p>
+                        El navegador utiliza HTTP para solicitar información,
+                        imágenes, archivos y otros recursos al servidor.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mt-4">
+
+                        <a
+                            class="btn btn-lg boton-principal"
+                            href="#metodos">
+
+                            Conocer GET y POST
+                        </a>
+
+                        <a
+                            class="btn btn-lg btn-outline-light"
+                            href="servidor.html">
+
+                            Siguiente etapa
+                            <i
+                                class="bi bi-arrow-right ms-2"
+                                aria-hidden="true">
+                            </i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+
+                    <figure class="m-0">
+                        <img
+                            src="img/http.png"
+                            alt="Solicitud HTTP enviada desde el navegador al servidor"
+                            class="imagen-principal imagen-hero">
+
+                        <figcaption class="visually-hidden">
+                            El navegador envía una solicitud HTTP.
+                        </figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido-principal">
+
+        <section>
+            <span class="badge paso-actual mb-3">
+                Paso 02
+            </span>
+
+            <h2>El navegador realiza una petición</h2>
+
+            <p>
+                Cuando el navegador necesita cargar una página, envía una
+                solicitud HTTP al servidor. Esta solicitud puede pedir datos,
+                imágenes y archivos, o enviar información desde un formulario.
+            </p>
+
+            <div
+                class="alert alerta-tecnologica mt-4 mb-0"
+                role="note">
+
+                <i
+                    class="bi bi-info-circle-fill me-2"
+                    aria-hidden="true">
+                </i>
+
+                <strong>HTTP</strong> permite la comunicación entre el
+                navegador y el servidor web.
+            </div>
+        </section>
+
+        <section class="seccion-ancha">
+            <h2>¿Qué contiene una solicitud?</h2>
+
+            <div class="row g-4 mt-2">
+
+                <article class="col-sm-6 col-lg-3">
+                    <div class="card tarjeta-concepto borde-morado h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-signpost-2 icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                Método
+                            </h3>
+
+                            <p class="card-text">
+                                Define la acción que se desea realizar,
+                                como GET o POST.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-sm-6 col-lg-3">
+                    <div class="card tarjeta-concepto borde-celeste h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-link-45deg icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                Ruta
+                            </h3>
+
+                            <p class="card-text">
+                                Señala la ubicación del recurso
+                                que se está solicitando.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-sm-6 col-lg-3">
+                    <div class="card tarjeta-concepto borde-rosa h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-card-list icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                Cabeceras
+                            </h3>
+
+                            <p class="card-text">
+                                Incluyen información sobre el navegador,
+                                idioma y formato.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-sm-6 col-lg-3">
+                    <div class="card tarjeta-concepto borde-amarillo h-100">
+                        <div class="card-body">
+
+                            <i
+                                class="bi bi-box-arrow-up icono-concepto"
+                                aria-hidden="true">
+                            </i>
+
+                            <h3 class="card-title h5 mt-3">
+                                Datos
+                            </h3>
+
+                            <p class="card-text">
+                                Contienen información adicional cuando
+                                la petición necesita enviarla.
+                            </p>
+
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="metodos" class="seccion-ancha">
+            <h2>Métodos GET y POST</h2>
+
+            <p>
+                Estos son dos de los métodos más utilizados en las
+                solicitudes HTTP.
+            </p>
+
+            <div class="table-responsive mt-4">
+                <table class="table tabla-tecnologica align-middle">
+
+                    <caption class="visually-hidden">
+                        Comparación de los métodos HTTP GET y POST.
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Método</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Cuándo se usa</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">
+                                <span class="badge text-bg-success">
+                                    GET
+                                </span>
+                            </th>
+
+                            <td>
+                                Solicita información al servidor.
+                            </td>
+
+                            <td>
+                                Al abrir una página o buscar información.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">
+                                <span class="badge text-bg-primary">
+                                    POST
+                                </span>
+                            </th>
+
+                            <td>
+                                Envía información al servidor.
+                            </td>
+
+                            <td>
+                                Al completar un formulario o iniciar sesión.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+        </section>
+
+        <section class="seccion-ancha">
+            <h2>Documentación externa</h2>
+
+            <div
+                class="alert alerta-tecnologica mb-0"
+                role="note">
+
+                Para ampliar la información sobre HTTP, puedes consultar
+
+                <a
+                    class="enlace-externo"
+                    href="https://developer.mozilla.org/es/docs/Web/HTTP"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    MDN Web Docs
+
+                    <i
+                        class="bi bi-box-arrow-up-right ms-1"
+                        aria-hidden="true">
+                    </i>
+                </a>.
+            </div>
+        </section>
+
+        <section class="seccion-ancha">
+            <h2 class="visually-hidden">
+                Navegación entre etapas
+            </h2>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between gap-3">
+
+                <a
+                    class="btn btn-outline-info btn-lg"
+                    href="index.html">
+
+                    <i
+                        class="bi bi-arrow-left me-2"
+                        aria-hidden="true">
+                    </i>
+
+                    Volver a Inicio
+                </a>
+
+                <a
+                    class="btn btn-lg boton-principal"
+                    href="servidor.html">
+
+                    Continuar al Servidor
+
+                    <i
+                        class="bi bi-arrow-right ms-2"
+                        aria-hidden="true">
+                    </i>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>
+            Actividad B2 - Solicitud HTTP
+        </p>
+    </footer>
+
+    <!-- JavaScript propio -->
+    <script src="js/script.js"></script>
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
